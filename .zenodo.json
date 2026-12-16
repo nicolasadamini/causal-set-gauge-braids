@@ -1,0 +1,22 @@
+{
+  "title": "Non-Lattice Causal-Set Gauge Theory, Exact 3+1D Ward Identities, Poisson-Void Soliton Tunneling, and Four-Strand Framed Braid Unification",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Adamini, Nicolas",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "description": "Standalone 14-benchmark C99/Python 3 suite and preprint covering non-lattice U(1), SU(3)_c, and chiral electroweak gauge theory on 3+1D Poisson causal sets, exact 15-digit 1-loop Ward-Takahashi cancellation, free-form 3+1D soliton self-healing, the Poisson-Void Soliton Tunneling constraint and its constructive linked causal-braid resolution, four-strand B4 Pati-Salam unification, and a three-mechanism non-SUSY Higgs hierarchy audit.",
+  "keywords": [
+    "Causal Set Theory",
+    "Lattice-Free Gauge Theory",
+    "Ward-Takahashi Identity",
+    "Topological Solitons",
+    "Pati-Salam Unification",
+    "Higgs Hierarchy"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}
