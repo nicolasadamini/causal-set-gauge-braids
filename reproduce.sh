@@ -47,7 +47,11 @@ echo "=== [10/12] B_4 CKM/PMNS, Thermal Leptogenesis & P_4 Dark Matter Audit ===
 echo "=== [11/12] Koide Q = 2/3 & Phase theta_0 = 2/9 Structural Audit ==="
 "$PYTHON" "$ROOT/src/b4_koide_z3_audit.py" | tee "$ROOT/results/11_b4_koide_z3_audit.txt"
 
-echo "=== [12/12] 2-Loop Higgs Veltman Hierarchy & B-L Scalar Portal Audit ==="
+echo "=== [12/13] 2-Loop Higgs Veltman Hierarchy & B-L Scalar Portal Audit ==="
 "$PYTHON" "$ROOT/src/higgs_veltman_portal_audit.py" | tee "$ROOT/results/12_higgs_veltman_portal_audit.txt"
 
-echo "=== ALL 12 BENCHMARKS COMPLETED SUCCESSFULLY ==="
+echo "=== [13/13] Linked 3+1D Causal-Link Braid Topology vs. Giant Poisson Void ==="
+"$CC" -O3 "$ROOT/src/linked_causal_braid_3d.c" -lm -o "$ROOT/bin/linked_causal_braid_3d"
+"$ROOT/bin/linked_causal_braid_3d" | tee "$ROOT/results/13_linked_causal_braid_3d.txt"
+
+echo "=== ALL 13 BENCHMARKS COMPLETED SUCCESSFULLY ==="

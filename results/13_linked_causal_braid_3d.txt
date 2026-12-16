@@ -1,0 +1,64 @@
+======================================================================================================
+  STRIKE #2: LINKED CAUSAL-LINK BRAID TOPOLOGY ON A PURE MEMORYLESS 3+1D POISSON CAUSAL SET
+  Constructive Resolution of the Poisson-Void Soliton Tunneling Theorem (ZERO No-Cut Veto!)
+======================================================================================================
+
+Pure Memoryless 3D Poisson Sprinkling: N = 3518 events, avg 16.8 causal links/event
+Planted Giant Empty Poisson Void: center = (+3.2, 0, 0), radius = 2.4 l_P (0 events inside!)
+
+>>> Exp 0: Baseline Failure Mode — Loose Pointwise SU(2) Node Field g_i on THIS EXACT Poisson Graph
+  Sweep   0: Core(Re g < 0) = 153, min(Re g) = -0.997 at (+0.39,+0.20,-0.53) -> Migrating to void...
+  Sweep  30: Core(Re g < 0) = 105, min(Re g) = -0.693 at (+0.39,+0.20,-0.53) -> Migrating to void...
+  Sweep  70: Core(Re g < 0) =   0, min(Re g) = +0.280 at (-1.73,+0.11,-2.12) -> UNWOUND THROUGH POISSON VOID!
+  Sweep 120: Core(Re g < 0) =   0, min(Re g) = +0.663 at (-1.73,+0.11,-2.12) -> UNWOUND THROUGH POISSON VOID!
+
+>>> Exp 1: Negative Control (2-Strand Hopf, V0=0.0 -> Ghost Unlinking!) (k_ten=3.0, V0=0.0, w=1.00)
+  Step   |  Total E  | r_rms | Aspect | Exact Sum|Lk| | MinDistToVoid | Status
+  -------+-----------+-------+--------+---------------+---------------+----------------------
+       0 |    227.61 |  3.92 | 3.11:1 |    1.00000    |     +0.08 l_P  | INTACT (healing...)
+    5000 |    184.16 |  3.72 | 2.05:1 |    0.00000    |     +0.11 l_P  | UNLINKED / COLLAPSED!
+   16666 |    120.48 |  3.29 | 2.66:1 |    0.00000    |     +0.08 l_P  | UNLINKED / COLLAPSED!
+   33333 |     41.93 |  2.07 | 3.02:1 |    0.00000    |     +0.03 l_P  | UNLINKED / COLLAPSED!
+   50000 |     30.34 |  2.13 | 5.22:1 |    0.00000    |     +0.03 l_P  | UNLINKED / COLLAPSED!
+  (Accepted 3706 / 50000 live Poisson-graph hops — ZERO artificial linking veto!)
+
+>>> Exp 2: Sub-Barrier Control (2-Strand Hopf, weak V0=0.8 -> Breaches Finite Barrier!) (k_ten=3.0, V0=0.8, w=1.00)
+  Step   |  Total E  | r_rms | Aspect | Exact Sum|Lk| | MinDistToVoid | Status
+  -------+-----------+-------+--------+---------------+---------------+----------------------
+       0 |    240.55 |  3.92 | 3.11:1 |    1.00000    |     +0.08 l_P  | INTACT (healing...)
+    5000 |    197.17 |  3.70 | 1.92:1 |    0.00000    |     +0.07 l_P  | UNLINKED / COLLAPSED!
+   16666 |    158.79 |  3.69 | 2.75:1 |    0.00000    |     +0.02 l_P  | UNLINKED / COLLAPSED!
+   33333 |    129.31 |  3.42 | 2.62:1 |    0.00000    |     +0.11 l_P  | UNLINKED / COLLAPSED!
+   50000 |    124.37 |  3.44 | 2.72:1 |    0.00000    |     +0.11 l_P  | UNLINKED / COLLAPSED!
+  (Accepted 3159 / 50000 live Poisson-graph hops — ZERO artificial linking veto!)
+
+>>> Exp 3A: Too-Small Squashed 2:1 Hopf Braid next to Giant Void (EXPAND to r*!) (k_ten=3.0, V0=75.0, w=1.00)
+  Step   |  Total E  | r_rms | Aspect | Exact Sum|Lk| | MinDistToVoid | Status
+  -------+-----------+-------+--------+---------------+---------------+----------------------
+       0 |   4328.99 |  2.85 | 3.13:1 |    1.00000    |     +0.02 l_P  | INTACT (healing...)
+    5000 |    685.79 |  5.45 | 1.36:1 |    1.00000    |     +0.39 l_P  | INTACT (healing...)
+   16666 |    649.04 |  5.39 | 1.54:1 |    1.00000    |     +0.50 l_P  | INTACT (healing...)
+   33333 |    639.79 |  5.55 | 1.43:1 |    1.00000    |     +0.66 l_P  | INTACT (healing...)
+   50000 |    634.74 |  5.54 | 1.45:1 |    1.00000    |     +0.66 l_P  | INTACT (healing...)
+  (Accepted 2086 / 50000 live Poisson-graph hops — ZERO artificial linking veto!)
+
+>>> Exp 3B: Too-Big   Squashed 2:1 Hopf Braid next to Giant Void (SHRINK to r*!) (k_ten=3.0, V0=75.0, w=1.00)
+  Step   |  Total E  | r_rms | Aspect | Exact Sum|Lk| | MinDistToVoid | Status
+  -------+-----------+-------+--------+---------------+---------------+----------------------
+       0 |    838.98 |  6.56 | 2.89:1 |    1.00000    |     +0.03 l_P  | INTACT (healing...)
+    5000 |    662.76 |  5.95 | 2.31:1 |    1.00000    |     +0.29 l_P  | INTACT (healing...)
+   16666 |    648.05 |  5.82 | 1.97:1 |    1.00000    |     +0.29 l_P  | INTACT (healing...)
+   33333 |    642.53 |  5.77 | 1.89:1 |    1.00000    |     +0.34 l_P  | INTACT (healing...)
+   50000 |    633.22 |  5.76 | 1.94:1 |    1.00000    |     +0.34 l_P  | INTACT (healing...)
+  (Accepted 2288 / 50000 live Poisson-graph hops — ZERO artificial linking veto!)
+
+>>> Exp 4: Full 4-Strand B4/P4 Mutually Linked Core (6 Hopf Links!) next to Giant Void (k_ten=3.0, V0=85.0, w=0.95)
+  Step   |  Total E  | r_rms | Aspect | Exact Sum|Lk| | MinDistToVoid | Status
+  -------+-----------+-------+--------+---------------+---------------+----------------------
+       0 |  14538.06 |  3.28 | 1.62:1 |    5.52939    |     +0.07 l_P  | UNLINKED / COLLAPSED!
+    6000 |   1799.31 |  5.83 | 1.06:1 |    6.00000    |     +0.22 l_P  | INTACT & HEALED!
+   20000 |   1651.54 |  5.98 | 1.08:1 |    6.00000    |     +0.04 l_P  | INTACT & HEALED!
+   40000 |   1622.41 |  6.06 | 1.11:1 |    6.00000    |     +0.22 l_P  | INTACT & HEALED!
+   60000 |   1620.68 |  6.07 | 1.12:1 |    6.00000    |     +0.22 l_P  | INTACT & HEALED!
+  (Accepted 1584 / 60000 live Poisson-graph hops — ZERO artificial linking veto!)
+
