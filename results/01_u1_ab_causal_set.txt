@@ -1,0 +1,26 @@
+===================================================================================
+TEST 1 & 2: EXACT U(1) GAUGE INVARIANCE & AHARONOV-BOHM ON 2+1D POISSON CAUSAL SET
+===================================================================================
+  [TEST 1] Max relative intensity error under wild random local U(1) gauge
+           rotation alpha(x) in [-pi, pi] at EVERY event: 3.445e-14  (EXACT MACHINE PRECISION!)
+
+  [TEST 2] Aharonov-Bohm Double-Slit Intensity (B == 0 everywhere on particle paths!):
+           Solenoid hidden inside wall at (x=4.0, y=0.0); baseline dark trough at y = +1.68
+
+  Flux Setting                     | I(y=0.00) | I(y=+1.68) | Peak y_max | Visibility V
+  ---------------------------------+-----------+-------------+------------+-------------
+  q*Phi = 0      (baseline)        |    1.000  |     0.019   |    +0.00   |    0.963
+  q*Phi = pi/2   (1/4 flux)        |    0.482  |     0.418   |    -0.72   |    0.975
+  q*Phi = pi     (1/2 flux - FLIP!) |    0.013  |     0.769   |    -1.44   |    0.967
+  q*Phi = 2*pi   (1 flux - RETURN) |    1.000  |     0.019   |    +0.00   |    0.963
+  Exact flux-quantum periodicity max|I(2*pi) - I(0)| / I_peak: 5.369e-16
+
+===================================================================================
+TEST 3: LORENTZ-FORCE MAGNETIC DEFLECTION FROM PURE CAUSAL-LINK U(1) PHASES
+===================================================================================
+  Uniform B_z | Measured <y_scr> (causal set) | Exact Lorentz +(qB/(2*k0))*L^2
+  ------------+-------------------------------+-------------------------------
+     -0.20    |             +0.555            |             +0.714
+     +0.00    |             +0.023            |             -0.000
+     +0.20    |             -0.486            |             -0.714
+     +0.40    |             -1.007            |             -1.429

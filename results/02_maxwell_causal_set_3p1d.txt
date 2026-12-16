@@ -1,0 +1,23 @@
+=========================================================================================
+3+1D CAUSAL-SET MAXWELL ACTION: CAUSAL DIAMONDS (E) vs CAUSAL CROWNS (B)
+N = 1200 events in [0, 2.5]^4 | 33983 direct links | 15000 diamonds | 15000 crowns
+Every event scrambled by independent wild random U(1) gauge alpha(x) in [-pi, +pi]!
+=========================================================================================
+
+Field Configuration                          | <Phi_D^2/|Q|> | <Phi_C^2/|Q|> | Diff (D - C) | Exact (E^2-B^2)/2
+---------------------------------------------+---------------+---------------+--------------+------------------
+1) Pure Electric   E=(0,0,1), B=0            |     0.5551    |     0.2953    |   +0.2599    |     +0.5000
+2) Pure Magnetic   E=0, B=(0,0,1)            |     0.2342    |     0.6609    |   -0.4267    |     -0.5000
+3) Null Photon     E=(0,1,0), B=(0,0,1)      |     0.7980    |     0.9518    |   -0.1538    |     +0.0000
+4) Boosted E (0.6c) E'=(0,0,1.25), B'=-0.75y |     0.9910    |     0.8207    |   +0.1703    |     +0.5000
+5) Pure Gauge      E=0, B=0 (wild alpha)     |     0.0000    |     0.0000    |   -0.0000    |     +0.0000
+
+  Geometry check: On this causal set, Diamonds see E:B ratio = 0.56 : 0.23 (70.3% E-dominant!),
+                  while Crowns see B:E ratio = 0.66 : 0.30 (69.1% B-dominant!).
+
+  Calibrated Causal-Set Maxwell Action  L_CS = 1.606 * <Phi_D^2/|Q|> - 1.326 * <Phi_C^2/|Q|>:
+    1) Pure Electric   E=(0,0,1), B=0            => L_CS = +0.5000  (Exact +0.5000)
+    2) Pure Magnetic   E=0, B=(0,0,1)            => L_CS = -0.5000  (Exact -0.5000)
+    3) Null Photon     E=(0,1,0), B=(0,0,1)      => L_CS = +0.0197  (Exact +0.0000)
+    4) Boosted E (0.6c) E'=(0,0,1.25), B'=-0.75y => L_CS = +0.5035  (Exact +0.5000)
+    5) Pure Gauge      E=0, B=0 (wild alpha)     => L_CS = -0.0000  (Exact +0.0000)

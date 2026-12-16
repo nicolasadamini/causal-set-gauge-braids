@@ -1,0 +1,27 @@
+===================================================================================
+  3+1D CAUSAL-SET 1-LOOP GAUGE WARD IDENTITY & REAL-TIME LIGHT-CONE UV/IR AUDIT
+===================================================================================
+
+[Test 1] Exact 1-Loop Gauge Ward Identity on a REAL 3+1D Random Poisson Causal Set:
+  Sprinkling: N = 160 events in 3+1D diamond, 689 direct binary causal links (ZERO lattice!)
+
+  Probe Configuration                                | Bubble Alone | Link Tadpole | TOTAL (Bubble+Tadpole)
+  ---------------------------------------------------+--------------+--------------+-----------------------
+  (1a) Constant A_mu (P = 0 -> Photon Mass m_gamma^2) |    +2.033192 |    -2.033192 |  +1.731948e-14
+  (1b) Longitudinal Pure Gauge d_mu alpha(x) at P!=0  |    +1.882371 |    -1.882371 |  +1.332268e-15
+  (1c) Physical Transverse Magnetic Field B_z != 0    |    +0.065208 |    -0.067242 |  -2.034210e-03
+
+[Test 2] Real-Time 3+1D Light-Cone Ward Cancellation Audit (R_lab = 5 .. 160 l_P):
+  Comparing: (A) Bare Bubble at P=0, (B) Gauge Total (Bubble+Tadpole) at P=0,
+             (C) Massive-Fermion QED Loop (m_e = 0.25) at P=(1,0,0,0),
+             (D) Exact Massless Spinor QED (m=0, current ~ 1/r^4) at P=(1,0,0,0)!
+
+  R_lab/l_P | (A) Bare Bubble P=0 | (B) Ward Total P=0 | (C) QED Loop (m_e=0.25, P=1) | (D) Massless Spinor QED (m=0, P=1)
+  ----------+---------------------+--------------------+------------------------------+-----------------------------------
+      5.0   |        0.15233      |      +0.000000     |           -0.036275          |            -0.063767
+     10.0   |        0.21845      |      +0.000000     |           -0.036753          |            -0.064588
+     20.0   |        0.28564      |      +0.000000     |           -0.036938          |            -0.064907
+     40.0   |        0.35310      |      +0.000000     |           -0.036997          |            -0.065007
+     80.0   |        0.42064      |      +0.000000     |           -0.037011          |            -0.065031
+    160.0   |        0.48820      |      +0.000000     |           -0.037014          |            -0.065037
+

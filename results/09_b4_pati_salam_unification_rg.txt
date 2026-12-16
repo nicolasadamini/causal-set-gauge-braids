@@ -1,0 +1,66 @@
+================================================================================
+  2-LOOP STANDARD MODEL & B4 PATI-SALAM GAUGE UNIFICATION, PROTON DECAY & HIGGS
+  Inputs: PDG 2024 exact at M_Z (alpha_em^-1=127.951, sin^2thW=0.23122, as=0.118)
+================================================================================
+
+[Control 0] Bare Standard Model (NO B4 Pati-Salam) — Exact 2-Loop Gauge Miss:
+  alpha_1 meets alpha_2 at mu_12 = 1.09e+13 GeV  (a1^-1 = a2^-1 = 42.20, a3^-1 = 37.30)
+  alpha_1 meets alpha_3 at mu_13 = 1.73e+14 GeV  (a1^-1 = a3^-1 = 40.38, a2^-1 = 43.58)
+  alpha_2 meets alpha_3 at mu_23 = 2.90e+16 GeV  (a2^-1 = a3^-1 = 46.13, a1^-1 = 40.38)
+  Verdict: Bare non-SUSY SM misses single-point unification by nearly 4 orders of magnitude!
+
+[Test 1] ZERO-KNOB B4 Pati-Salam Left-Right Parity Scale Prediction (g_2L = g_2R at M_PS):
+  Condition: alpha_1^-1(M_PS) = (3/5) alpha_2^-1(M_PS) + (2/5) alpha_3^-1(M_PS)
+  ==> PREDICTED M_PS = 4.409e+13 GeV !
+      At M_PS: alpha_4^-1 = 38.863, alpha_2L^-1 = alpha_2R^-1 = 42.895, alpha_1^-1 = 41.280
+  Compare against our INDEPENDENT neutrino/leptogenesis/Braidon scale: (2-5) x 10^14 GeV!
+  (Within a factor of ~3-6x with ZERO free gauge parameters!)
+
+[Test 2] Exact 2-Loop SU(4)_c x SU(2)_L x SU(2)_R Running Above M_PS & Proton Decay:
+
+  >>> PS-LR-Triplet (Phi + Delta_L + Delta_R, exact LR symmetry)
+      Fixed LR scale M_PS = 4.41e+13 GeV  ==>  EXACT Unification at M_GUT = 7.95e+14 GeV (YES (< M_P))
+      Unified alpha_GUT^-1 = 40.93 (alpha_GUT = 1/40.9)
+      Proton lifetime tau(p -> e+ pi0) ~ 1.07e+31 yr  (Super-K > 2.4e34 yr -> RULED OUT!)
+      Leptoquark K_L -> mu e bound (M_PS > 1.5e6 GeV): PASSED by 2.9e+07x!
+      [Top-Down Prediction from SINGLE alpha_GUT at M_GUT]:
+        Predicted sin^2(thW)(M_Z) = 0.23127  (PDG: 0.23122, err = 0.02%)
+        Predicted alpha_em^-1(0)  = 137.07    (PDG: 137.04, err = 0.02%)
+        Predicted alpha_s(M_Z)    = 0.1180   (PDG: 0.1180)
+
+  >>> PS-LR-Doublet (Phi + chi_L + chi_R, minimal 4-strand Higgs!)
+      Fixed LR scale M_PS = 4.41e+13 GeV  ==>  EXACT Unification at M_GUT = 9.87e+14 GeV (YES (< M_P))
+      Unified alpha_GUT^-1 = 43.86 (alpha_GUT = 1/43.9)
+      Proton lifetime tau(p -> e+ pi0) ~ 2.91e+31 yr  (Super-K > 2.4e34 yr -> RULED OUT!)
+      Leptoquark K_L -> mu e bound (M_PS > 1.5e6 GeV): PASSED by 2.9e+07x!
+      [Top-Down Prediction from SINGLE alpha_GUT at M_GUT]:
+        Predicted sin^2(thW)(M_Z) = 0.23122  (PDG: 0.23122, err = 0.00%)
+        Predicted alpha_em^-1(0)  = 137.04    (PDG: 137.04, err = 0.01%)
+        Predicted alpha_s(M_Z)    = 0.1180   (PDG: 0.1180)
+
+  >>> PS-Asym-Triplet (Phi + Delta_R only, D-parity broken)
+      EXACT 3-way unification found at M_PS = 1.03e+12 GeV, M_GUT = 3.02e+15 GeV!
+      Unified alpha_GUT^-1 = 44.35 (miss = 0.027), alpha_GUT = 1/44.3
+      Proton lifetime tau(p -> e+ pi0) ~ 2.61e+33 yr  (Super-K limit > 2.4e34 yr -> RULED OUT!)
+
+[Test 3] 2-Loop Higgs Quartic Running & Electroweak Vacuum Stability (M_H = 125.25 GeV):
+  Scale mu (GeV)  |   y_t(mu)  | lambda_H(mu) | Vacuum Status
+  ----------------+------------+--------------+-----------------------------
+      1.74e+02    |   0.9345   |   +0.12585   | STABLE (lam > 0)
+      9.95e+03    |   0.7740   |   +0.06842   | STABLE (lam > 0)
+      1.00e+07    |   0.6244   |   +0.02194   | STABLE (lam > 0)
+      1.00e+10    |   0.5341   |   +0.00089   | STABLE (lam > 0)
+      9.98e+10    |   0.5107   |   -0.00321   | METASTABLE (lam < 0!)
+      5.40e+13    |   0.4573   |   -0.00993   | METASTABLE (lam < 0!)
+      9.98e+15    |   0.4213   |   -0.01212   | METASTABLE (lam < 0!)
+      9.96e+18    |   0.3815   |   -0.01212   | METASTABLE (lam < 0!)
+
+  Exact bare SM instability crossing: mu_inst = 1.58e+10 GeV (benchmark Buttazzo 2013: ~1e10 GeV!)
+  Minimum lambda_H = -0.01244 ==> Bounce action S_B = 2115.3 ==> Decay prob ~ 10^-711 (LIFETIME >> 10^500 yr!)
+  Honest Finding on Higgs Stability & Hierarchy:
+    - Because M_PS ~ 4.4e+13 GeV sits ABOVE mu_inst ~ 1.6e+10 GeV, the Pati-Salam
+      threshold alone does NOT prevent lambda_H from dipping slightly negative (-0.013),
+      unless a lighter intermediate B-L / scalar portal sits below 10^10 GeV.
+    - However, the vacuum stays safely METASTABLE (lifetime > 10^500 years), AND
+      lambda_H(M_P) ~ -0.013 sits eerily close to ZERO right at the Planck scale!
+    - The electroweak hierarchy (why M_H = 125 GeV << M_PS ~ 10^14 GeV) remains OPEN.

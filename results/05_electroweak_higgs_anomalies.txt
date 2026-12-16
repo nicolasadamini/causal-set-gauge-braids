@@ -1,0 +1,22 @@
+=========================================================================================
+STANDARD MODEL PILLAR 2: CHIRAL SU(2)_L x U(1)_Y PARITY VIOLATION, HIGGS, & ANOMALIES
+=========================================================================================
+1) EXACT 4D CHIRAL GAUGE & GRAVITATIONAL ANOMALY CANCELLATION OF 3-STRAND BRAID SPECTRUM:
+   [SU(3)_c]^2 U(1)_Y  = +0.00e+00   (EXACT ZERO!)
+   [SU(2)_L]^2 U(1)_Y  = +0.00e+00   (EXACT ZERO!)
+   [U(1)_Y]^3          = +2.29e-16   (EXACT ZERO!)
+   [Gravity]^2 U(1)_Y  = +0.00e+00   (EXACT ZERO!)
+   Witten SU(2) global = 4 LH doublets (EVEN -> ZERO Witten anomaly!)
+   (And notice: if you remove even ONE of the 3 quark colors from the 3-strand braid, ALL 4 break!)
+
+2) CHIRAL SU(2)_L x U(1)_Y CAUSAL-LINK PROPAGATION & MAXIMAL PARITY VIOLATION:
+   Max covariant error under wild local SU(2)_L x U(1)_Y rotation: 1.24e-16 (EXACT!)
+   Left-handed  e_L -> nu_L weak transition probability:           0.4541 (ACTIVE!)
+   Right-handed e_R -> nu_R weak transition probability:           0.0000 (100% BLIND — PARITY VIOLATED!)
+
+3) HIGGS LINK-COVARIANT SYMMETRY BREAKING (g=0.6529, g'=0.3499, v=246.22 GeV):
+   Photon gamma mass: M_gamma =   0.0000 GeV  (Exact 0.0000 GeV — unbroken U(1)_EM!)
+   W^+- boson mass:   M_W     =  80.3785 GeV  (Observed PDG: 80.38 GeV!)
+   Z^0  boson mass:   M_Z     =  91.1936 GeV  (Observed PDG: 91.19 GeV!)
+   Weinberg angle:    sin^2(theta_W) = 0.2231 (Observed ~0.223 on-shell / 0.231 MS-bar)
+   Custodial rho_EW:  M_W^2 / (M_Z^2 cos^2 theta_W) = 1.000000 (EXACT 1.000000!)
