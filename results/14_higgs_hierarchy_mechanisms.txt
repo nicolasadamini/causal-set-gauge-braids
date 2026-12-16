@@ -1,0 +1,79 @@
+================================================================================================
+  [MECHANISM 1] NON-LOCAL CAUSAL-SET UV DAMPING (Sorkin Box_CS & Exponential Form Factor)
+================================================================================================
+  Tree-level Higgs mass-squared |mu_H^2| = M_H^2 / 2 = 7843.8 GeV^2
+  Veltman coefficient at EW scale: C_V(m_t) = -3.4491
+
+  Form-Factor M_NL (GeV) | Running C_V(M_NL) | Exp-Damped |dm_H^2| | Exp Fine-Tuning | Sorkin Box_CS (k->M_P)
+  -----------------------+-------------------+---------------------+-----------------+-----------------------
+          5.00e+02       |      -3.0120      |       4.768e+03     |      6.08e-01   |        5.40e+64
+          1.00e+03       |      -2.7798      |       1.760e+04     |      2.24e+00   |        1.25e+64
+          1.90e+03       |      -2.5929      |       5.928e+04     |      7.56e+00   |        3.22e+63
+          1.00e+04       |      -2.2029      |       1.395e+06     |      1.78e+02   |        9.88e+61
+          1.00e+07       |      -1.3086      |       8.287e+11     |      1.06e+08   |        5.87e+55
+          4.41e+13       |      -0.5408      |       6.658e+24     |      8.49e+20   |        1.25e+42
+          1.22e+19       |      -0.2105      |       1.987e+35     |      2.53e+31   |        1.27e+31
+
+  HONEST VERDICT (Mechanism 1):
+    - Bare Sorkin Box_CS UV flattening (-B_4 -> const) DOES NOT soften quadratic loops;
+      in fact, weakening 1/k^2 -> 1/M_NL^2 increases UV sensitivity above M_NL.
+    - Even with an exponential causal-link form factor exp(-k^2/M_NL^2), keeping tuning <= 10
+      requires M_NL <= 2.20 TeV (running C_V; 1.90 TeV static EW C_V), ruled out as a Planck cure!
+
+================================================================================================
+  [MECHANISM 2] CLASSICAL SCALE INVARIANCE + RADIATIVE COLEMAN-WEINBERG U(1)_{B-L} BREAKING
+  ZERO Bare Scalar Mass Terms (m_H^2 = m_S^2 = 0)! Native to 4-Strand B4 Pati-Salam!
+================================================================================================
+  Physics: Dimensional transmutation drives lam_S(mu) -> 0 at mu ~ v_S (like Lambda_QCD!),
+           generating M_Z' = 2*g_BL*v_S and triggering EWSB: v_EW = sqrt(lam_HS/(2*lam_H)) * v_S.
+
+  v_S(TeV) | g_BL(M_Z') | M_Z'(TeV) | M_S(GeV) | lam_HS(M_Z') | |sin th| | lam_S(M_P) | g_BL(M_P) | min lam_H | Verdict
+  ---------+------------+-----------+----------+--------------+----------+------------+-----------+-----------+-----------------------------
+     10.0  |     0.18   |    3.60   |   252.6  |    9.62e-05  |  0.0080  |    0.0240  |    0.198  |  -0.0129  | RULED OUT (LHC Z' < 5.1 TeV)
+     15.0  |     0.18   |    5.40   |   378.9  |    4.03e-05  |  0.0020  |    0.0237  |    0.198  |  -0.0129  | PASSES (SM-like metastable)
+     20.0  |     0.18   |    7.20   |   505.2  |    2.17e-05  |  0.0008  |    0.0235  |    0.198  |  -0.0130  | PASSES (SM-like metastable)
+     25.0  |     0.20   |   10.00   |   779.7  |    1.32e-05  |  0.0003  |    0.0362  |    0.225  |  -0.0128  | PASSES (SM-like metastable)
+     30.0  |     0.22   |   13.20   |  1132.1  |    8.81e-06  |  0.0001  |    0.0541  |    0.255  |  -0.0127  | PASSES (SM-like metastable)
+     40.0  |     0.24   |   19.20   |  1796.4  |    4.68e-06  |  0.0000  |    0.0787  |    0.287  |  -0.0125  | PASSES (SM-like metastable)
+     50.0  |     0.26   |   26.00   |  2635.4  |    2.86e-06  |  0.0000  |    0.1128  |    0.322  |  -0.0123  | PASSES (SM-like metastable)
+     80.0  |     0.28   |   44.80   |  4890.3  |    1.03e-06  |  0.0000  |    0.1583  |    0.361  |  -0.0122  | PASSES (SM-like metastable)
+    100.0  |     0.30   |   60.00   |  7017.3  |    6.30e-07  |  0.0000  |    0.2237  |    0.406  |  -0.0120  | PASSES (SM-like metastable)
+     30.0  |     0.45   |   27.00   |  4736.7  |    7.91e-06  |  0.0000  |     >4pi   |    >4pi   |  -0.0089  | LANDAU POLE < M_P!
+
+  CRITICAL HONEST FORK (Conformal B-L vs. High-Scale M_PS = 4.41e13 GeV):
+    1. PURE CONFORMAL U(1)_{B-L} WIN: With ZERO bare mass terms, natural g_BL(M_Z') = 0.18-0.30
+       generates v_S = 15-100 TeV (M_Z' = 5.4-60 TeV >= 5.1 TeV LHC bound!), triggers exact
+       v_EW = 246.22 GeV & M_H = 125.25 GeV, keeps |sin theta| <= 0.0020 (< 0.20),
+       and stays strictly PERTURBATIVE all the way to M_P (g_BL(M_P) = 0.198-0.406)!
+       Note: Because lam_HS ~ 10^-6 - 10^-5 is tiny, min(lam_H) ~ -0.0130 remains
+       SM-like metastable (lifetime >> age of universe) unless an extra threshold lifts lam_H.
+    2. HONEST TENSION WITH M_PS = 4.41e13 GeV: Even with classical scale invariance,
+       heavy charged SU(4)_c x SU(2)_R gauge bosons at M_PS = 4.41e13 GeV induce a finite
+       2-loop gauge-mediated shift |dm_H^2| ~ (g_2^4/(16pi^2)^2) M_PS^2 => tuning ~ 1.75e+18!
+       Thus classical scale invariance cleanly cures the Planck hierarchy ONLY if the
+       full B4 breaking scale sits near TeV-100 TeV OR if the Higgs is composite (Mech. 3)!
+
+================================================================================================
+  [MECHANISM 3] COMPOSITE / PSEUDO-GOLDSTONE (pNGB) B4 BRAID-BOUND HIGGS AUDIT
+================================================================================================
+  Physics: If the Higgs is a composite bound state of causal-link braids at scale f_H,
+           the quadratic top/gauge loop cuts off physically at m_* ~ g_* f_H (NOT M_P!).
+           LHC Higgs coupling precision requires kappa_V = sqrt(1 - v^2/f_H^2) >= 0.96.
+
+  Scale f_H (TeV) | xi = (v/f_H)^2 | kappa_V (LHC>=0.96)     | Naive Tuning (1/xi) | Reduction vs M_P (2.34e31)
+  ----------------+----------------+-------------------------+---------------------+---------------------------
+       0.60       |     0.1684     |  0.9119 (TENSION (LHC)) |          5.9        |           3.94e+30x
+       0.80       |     0.0947     |  0.9515 (TENSION (LHC)) |         10.6        |           2.22e+30x
+       1.00       |     0.0606     |  0.9692 (PASSES LHC   ) |         16.5        |           1.42e+30x
+       1.20       |     0.0421     |  0.9787 (PASSES LHC   ) |         23.8        |           9.85e+29x
+       1.50       |     0.0269     |  0.9864 (PASSES LHC   ) |         37.1        |           6.30e+29x
+       2.00       |     0.0152     |  0.9924 (PASSES LHC   ) |         66.0        |           3.55e+29x
+       3.00       |     0.0067     |  0.9966 (PASSES LHC   ) |        148.5        |           1.58e+29x
+
+  HONEST VERDICT (Mechanism 3):
+    - A composite pNGB B4 braid-bound Higgs at f_H = 1.0-1.5 TeV slashes fine-tuning by
+      ~10^30x (from 2.34e31 down to 16.5-37.1, i.e. 3%-6% tuning!) while passing current
+      LHC Higgs coupling bounds (kappa_V = 0.969-0.986) AND decoupling EW from M_PS!
+    - Falsifiable prediction: HL-LHC / FCC-ee measuring kappa_V to 0.5% precision will
+      directly detect or exclude f_H <= 2.5 TeV!
+

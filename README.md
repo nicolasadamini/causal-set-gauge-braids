@@ -6,7 +6,7 @@
 
 ## Overview
 
-This repository contains the manuscript and complete 13-benchmark C99 / Python 3 reproduction suite covering non-lattice gauge theory on 3+1D Poisson causal sets, exact 1-loop Ward–Takahashi cancellation, free-form 3+1D framed soliton self-healing (the Poisson-void tunneling theorem and its constructive linked-braid resolution), and a quantitative audit of four-strand $B_4(\mathrm{SU}(4)_c) \times \mathrm{SU}(2)_{\mathrm{tether}}$ Pati–Salam matter unification.
+This repository contains the manuscript and complete 14-benchmark C99 / Python 3 reproduction suite covering non-lattice gauge theory on 3+1D Poisson causal sets, exact 1-loop Ward–Takahashi cancellation, free-form 3+1D framed soliton self-healing (the Poisson-void tunneling theorem and its constructive linked-braid resolution), and a quantitative audit of four-strand $B_4(\mathrm{SU}(4)_c) \times \mathrm{SU}(2)_{\mathrm{tether}}$ Pati–Salam matter unification.
 
 ### Key Verified Results
 
@@ -25,6 +25,7 @@ This repository contains the manuscript and complete 13-benchmark C99 / Python 3
 | **Koide $Q = 2/3$ Audit** | `src/b4_koide_z3_audit.py` | Honest audit: $Z_3$ equipartition explains lepton-vs-quark contrast, but QED running shifts $Q \to 0.66783$ ($>180\sigma$) at high scale. |
 | **Higgs Veltman & $B-L$ Portal** | `src/higgs_veltman_portal_audit.py` | Honest negative on hierarchy ($10^{21}\text{–}10^{31}$ tuning stays open); single neutral $B-L$ singlet scalar ($\lambda_{HS} = 0.15\text{–}0.30$) keeps $\lambda_H > 0$ & perturbative to $M_P$. |
 | **Linked Causal-Braid vs. Giant Void** | `src/linked_causal_braid_3d.c` | Constructive resolution on the exact same memoryless Poisson graph + planted $R=2.4\,\ell_P$ void (ZERO no-cut veto): loose node field unwinds (`153 -> 0`), controls ($V_0 = 0, 0.8$) unlink (`1 -> 0`), while 2-strand Hopf converges from both sides (`E = 634.74` vs `633.22`, `Lk = 1.00000`) and 4-strand $B_4/P_4$ heals to spherical `1.12:1` with `6.00000/6` links intact! |
+| **3-Mechanism Higgs Hierarchy Audit** | `src/higgs_hierarchy_mechanisms.py` | Rules out Planck non-locality ($M_{\mathrm{NL}} \le 2.20\text{ TeV}$); conformal CW $\mathrm{U}(1)_{B-L}$ triggers exact EWSB with zero bare masses ($M_{Z'} = 5.4\text{–}60\text{ TeV}$, perturbative to $M_P$) but clashes with $M_{\mathrm{PS}}$ at 2 loops ($1.75\times 10^{18}$); composite pNGB $B_4$ Higgs ($f_H = 1.0\text{–}1.5\text{ TeV}$) slashes tuning $\sim 10^{30}\times$ to `16.5–37.1` ($\kappa_V = 0.969\text{–}0.986$, testable at HL-LHC/FCC-ee). |
 
 ## Quickstart Reproduction
 
@@ -37,7 +38,7 @@ Requirements: any C99 compiler (`cc`, `clang`, or `gcc`) and `python3` (standard
 Or via `Makefile`:
 
 ```bash
-make reproduce   # Compile and run all 13 benchmarks, writing logs to results/
+make reproduce   # Compile and run all 14 benchmarks, writing logs to results/
 make pdf         # Rebuild paper/causal-set-gauge-braids.pdf via xelatex
 ```
 
