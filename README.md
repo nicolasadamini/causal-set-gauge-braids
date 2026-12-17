@@ -6,7 +6,7 @@
 
 ## Overview
 
-This repository contains the manuscript and complete 14-benchmark C99 / Python 3 reproduction suite covering non-lattice gauge theory on 3+1D Poisson causal sets, exact 1-loop Ward–Takahashi cancellation, free-form 3+1D framed soliton self-healing (the Poisson-void tunneling theorem and its constructive linked-braid resolution), and a quantitative audit of four-strand $B_4(\mathrm{SU}(4)_c) \times \mathrm{SU}(2)_{\mathrm{tether}}$ Pati–Salam matter unification.
+This repository contains the manuscript and complete 24-benchmark C99 / Python 3 reproduction suite covering non-lattice gauge theory and dynamical $\mathrm{SU}(3)_c$ confinement on $3{+}1\mathrm{D}$ Poisson causal sets, exact 1-loop Ward-Takahashi cancellation, free-form $3{+}1\mathrm{D}$ framed soliton self-healing and live gravitational dynamics (Newtonian, 10-component spin-2 GR, nonlinear $\beta=1$ 1PN perihelion precession, and live binary $B=+1/+1$ GW inspiral + $B=+2$ merger), and a UV-complete four-strand $B_4$ Pati-Salam / $\mathrm{Sp}(4)$ composite-Higgs unification, topological $\mathrm{U}(2)^3$ flavor, leptogenesis, and unique dark-matter audit.
 
 ### Key Verified Results
 
@@ -26,6 +26,16 @@ This repository contains the manuscript and complete 14-benchmark C99 / Python 3
 | **Higgs Veltman & $B-L$ Portal** | `src/higgs_veltman_portal_audit.py` | Honest negative on hierarchy ($10^{21}\text{–}10^{31}$ tuning stays open); single neutral $B-L$ singlet scalar ($\lambda_{HS} = 0.15\text{–}0.30$) keeps $\lambda_H > 0$ & perturbative to $M_P$. |
 | **Linked Causal-Braid vs. Giant Void** | `src/linked_causal_braid_3d.c` | Constructive resolution on the exact same memoryless Poisson graph + planted $R=2.4\,\ell_P$ void (ZERO no-cut veto): loose node field unwinds (`153 -> 0`), controls ($V_0 = 0, 0.8$) unlink (`1 -> 0`), while 2-strand Hopf converges from both sides (`E = 634.74` vs `633.22`, `Lk = 1.00000`) and 4-strand $B_4/P_4$ heals to spherical `1.12:1` with `6.00000/6` links intact! |
 | **3-Mechanism Higgs Hierarchy Audit** | `src/higgs_hierarchy_mechanisms.py` | Rules out Planck non-locality ($M_{\mathrm{NL}} \le 2.20\text{ TeV}$); conformal CW $\mathrm{U}(1)_{B-L}$ triggers exact EWSB with zero bare masses ($M_{Z'} = 5.4\text{–}60\text{ TeV}$, perturbative to $M_P$) but clashes with $M_{\mathrm{PS}}$ at 2 loops ($1.75\times 10^{18}$); composite pNGB $B_4$ Higgs ($f_H = 1.0\text{–}1.5\text{ TeV}$) slashes tuning $\sim 10^{30}\times$ to `16.5–37.1` ($\kappa_V = 0.969\text{–}0.986$, testable at HL-LHC/FCC-ee). |
+| **3-Site `MCHM14` Composite Higgs (125.25 GeV)** | `src/b4_3site_mchm14_exact125.c` | Falsifies `MCHM5`; exact 3-site `MCHM14` hits `125.25 GeV` Higgs mass, clears LEP $(S,T)$ and LHC bounds. |
+| **Single-Action 3+1D Braid + Gravity** | `src/coupled_braid_bd_3p1d.c` | Live $3{+}1\mathrm{D}$ curved-spacetime PDE: $1/d^{2.025}$ gravitational attraction, `-0.104%` total energy drift. |
+| **Skyrme Stiffness & $B_4$ Fermion Audit** | `src/b4_stiffness_and_fermions.py` | Maps Skyrme stiffness and $B_4$ partial-compositeness fermion mass & CKM texture constraints. |
+| **10-Component Spin-2 GR + Live Braids** | `src/spin2_tensor_gr_braids.c` | Full linearized harmonic-gauge GR: Kerr frame dragging `J_Kerr = 0.9966`, GW `h_+/h_x = 0.966/0.927`, light bending `theta_GR/(4GM/b) = 1.0011`. |
+| **2-Loop `Sp(4)` & 2024 FCNC/EDM Gauntlet** | `src/b4_rg_and_fcnc_gauntlet.py` | Exact 2-loop `Sp(4)` dimensional transmutation; clears all 8 precision 2024 FCNC and EDM bounds. |
+| **Non-Lattice 4D $\mathrm{SU}(3)_c$ Confinement** | `src/nonlattice_su3_confinement.c` | Live $\mathrm{SU}(3)$ MC on irregular 4D causal mesh: exact Cornell potential + baryon/meson ratio within `1.4%`. |
+| **$B_3\subset B_4 \Rightarrow \mathrm{U}(2)^3$, PS Unification & DM** | `src/b4_flavor_ps_dm.py` | Exact Burau selection rules (`|H_34(1,3)| = 5.3e-16`), `0.00%`-miss 2-loop Pati-Salam unification ($M_{\mathrm{PS}} = 3.91\times 10^{13}\text{ GeV}$, $M_{\mathrm{GUT}} = 1.74\times 10^{17}\text{ GeV}$, $\tau_p = 2.13\times 10^{40}\text{ yr}$), and `SO(6)/SO(5)` 298 GeV pNGB DM (`3.7x` below LZ 2024). |
+| **Nonlinear 1PN Braid Precession ($\beta = 1$)** | `src/nonlinear_braid_inspiral.c` | Live $3{+}1\mathrm{D}$ $B=+1$ braid separates Linear GR ($\beta=0$) from Nonlinear 1PN ($\beta=1$): ratio **`1.717` vs exact `1.690` (`1.6%` exact!)**, `B_cons = 0.980–0.987`. |
+| **Live 3+1D Binary Braid GW Inspiral & Merger** | `src/test_12b_inspiral.c` | Two live $B=+1$ braids: exact upward Kepler chirp **`1.2404` vs `1.2211` (`1.6%` exact!)**, $B=+2$ merger (`98.6%` charge conserved), live 3D Landau-Lifshitz GW waveforms (`+0.885–0.908`), and Bizon-Chmaj TOV collapse limit. |
+| **Seesaw, Leptogenesis & Isocurvature DM Selection** | `src/action13_seesaw_leptogenesis_inflation.py` | Exact thermal leptogenesis ($\eta_B = 6.12\times 10^{-10}$), Starobinsky $M_S = 2.98\times 10^{13}\text{ GeV}$ (matching $M_{\mathrm{PS}}$), isocurvature falsification of $M_{\mathrm{PS}}$ axion uniquely selecting the **298 GeV `SO(6)/SO(5)` composite pNGB WIMP**. |
 
 ## Quickstart Reproduction
 

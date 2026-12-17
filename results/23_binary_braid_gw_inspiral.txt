@@ -1,0 +1,71 @@
+Action #12B running with OpenMP (8 threads)
+
+[1D Exact Hedgehog (kappa=2.0, m_pi=0.80)]: E2=83.68, E4=130.13, E0=15.58, M=229.39 | Derrick=0.99767
+
+==================================================================================
+TEST 12B: Live 3+1D Binary B=+1/+1 Braid Mutual Orbit, Spin-2 GW & 2.5PN Inspiral
+          (n_steps=5200, t_max=114.4, Matched Runs: alpha_RR = 0.0, 1.0, 400.0)
+==================================================================================
+  [Init alpha_RR=0.0] M1_flat=236.59 M1_curved=207.26 G*M1_eff=0.0394 z_det=3.375 B_init=1.8451
+    [step= 500 t= 11.00] d=5.7409 ang=+0.290 w=0.02757 L=94.16 E_orb=-0.1231 B=1.8219 hp=-1.54e-04 hx=+6.71e-05
+    [step=1000 t= 22.00] d=5.7617 ang=+0.577 w=0.02670 L=91.86 E_orb=-0.1906 B=1.8096 hp=-4.03e-05 hx=-1.32e-04
+    [step=1500 t= 33.00] d=5.6250 ang=+0.868 w=0.02622 L=85.97 E_orb=-0.3041 B=1.7898 hp=-6.02e-05 hx=-1.43e-04
+    [step=2000 t= 44.00] d=5.5062 ang=+1.173 w=0.02843 L=89.31 E_orb=-0.2134 B=1.7803 hp=-3.19e-05 hx=+1.41e-04
+    [step=2500 t= 55.00] d=5.4332 ang=+1.487 w=0.02922 L=89.39 E_orb=-0.1839 B=1.7862 hp=+1.05e-04 hx=+4.50e-05
+    [step=3000 t= 66.00] d=5.1466 ang=+1.825 w=0.03455 L=94.83 E_orb=+0.1261 B=1.7888 hp=+1.64e-04 hx=+4.91e-04
+    [step=3500 t= 77.00] d=4.7082 ang=+2.217 w=0.04087 L=93.89 E_orb=+0.2559 B=1.7978 hp=+4.22e-05 hx=+6.86e-04
+    [step=4000 t= 88.00] d=4.0051 ang=+2.710 w=0.05695 L=94.67 E_orb=+1.0330 B=1.8061 hp=-7.26e-04 hx=+4.34e-04
+    [step=4500 t= 99.00] d=2.7179 ang=+3.592 w=0.13060 L=99.98 E_orb=+4.0788 B=1.8116 hp=-6.66e-04 hx=-1.34e-03
+    [step=5000 t=110.00] d=2.8781 ang=+5.178 w=0.10979 L=94.24 E_orb=+3.0860 B=1.8230 hp=+2.03e-03 hx=+8.86e-04
+  [Init alpha_RR=1.0] M1_flat=236.59 M1_curved=207.26 G*M1_eff=0.0394 z_det=3.375 B_init=1.8451
+    [step= 500 t= 11.00] d=5.7409 ang=+0.290 w=0.02757 L=94.16 E_orb=-0.1231 B=1.8219 hp=-1.54e-04 hx=+6.71e-05
+    [step=1000 t= 22.00] d=5.7617 ang=+0.577 w=0.02670 L=91.86 E_orb=-0.1907 B=1.8096 hp=-4.03e-05 hx=-1.32e-04
+    [step=1500 t= 33.00] d=5.6250 ang=+0.868 w=0.02622 L=85.97 E_orb=-0.3041 B=1.7898 hp=-6.02e-05 hx=-1.43e-04
+    [step=2000 t= 44.00] d=5.5060 ang=+1.173 w=0.02843 L=89.31 E_orb=-0.2134 B=1.7803 hp=-3.18e-05 hx=+1.41e-04
+    [step=2500 t= 55.00] d=5.4329 ang=+1.487 w=0.02922 L=89.38 E_orb=-0.1841 B=1.7862 hp=+1.05e-04 hx=+4.50e-05
+    [step=3000 t= 66.00] d=5.1459 ang=+1.825 w=0.03455 L=94.81 E_orb=+0.1259 B=1.7888 hp=+1.64e-04 hx=+4.91e-04
+    [step=3500 t= 77.00] d=4.7068 ang=+2.217 w=0.04089 L=93.87 E_orb=+0.2562 B=1.7978 hp=+4.21e-05 hx=+6.87e-04
+    [step=4000 t= 88.00] d=4.0021 ang=+2.711 w=0.05731 L=95.13 E_orb=+1.0636 B=1.8061 hp=-7.27e-04 hx=+4.34e-04
+    [step=4500 t= 99.00] d=2.7135 ang=+3.594 w=0.13017 L=99.32 E_orb=+4.0078 B=1.8117 hp=-6.64e-04 hx=-1.34e-03
+    [step=5000 t=110.00] d=2.8758 ang=+5.180 w=0.10949 L=93.84 E_orb=+3.0329 B=1.8233 hp=+2.03e-03 hx=+8.96e-04
+  [Init alpha_RR=400.0] M1_flat=236.59 M1_curved=207.26 G*M1_eff=0.0394 z_det=3.375 B_init=1.8451
+    [step= 500 t= 11.00] d=5.7405 ang=+0.290 w=0.02746 L=93.76 E_orb=-0.1340 B=1.8219 hp=-1.53e-04 hx=+6.72e-05
+    [step=1000 t= 22.00] d=5.7563 ang=+0.575 w=0.02647 L=90.90 E_orb=-0.2147 B=1.8097 hp=-4.01e-05 hx=-1.31e-04
+    [step=1500 t= 33.00] d=5.6036 ang=+0.862 w=0.02592 L=84.34 E_orb=-0.3391 B=1.7898 hp=-5.78e-05 hx=-1.43e-04
+    [step=2000 t= 44.00] d=5.4511 ang=+1.165 w=0.02826 L=87.03 E_orb=-0.2647 B=1.7805 hp=-2.39e-05 hx=+1.42e-04
+    [step=2500 t= 55.00] d=5.3068 ang=+1.480 w=0.02968 L=86.61 E_orb=-0.2210 B=1.7869 hp=+1.31e-04 hx=+4.99e-05
+    [step=3000 t= 66.00] d=4.8705 ang=+1.830 w=0.03691 L=90.75 E_orb=+0.1487 B=1.7892 hp=+1.84e-04 hx=+5.30e-04
+    [step=3500 t= 77.00] d=4.1766 ang=+2.268 w=0.04882 L=88.26 E_orb=+0.4654 B=1.8013 hp=-2.67e-05 hx=+8.91e-04
+    [step=4000 t= 88.00] d=2.8005 ang=+2.978 w=0.09878 L=80.28 E_orb=+2.0251 B=1.8004 hp=-1.63e-03 hx=+1.40e-04
+    [step=4500 t= 99.00] d=1.9882 ang=+4.398 w=0.13160 L=53.91 E_orb=-0.5541 B=1.8069 hp=+1.47e-03 hx=-1.97e-04
+    [step=5000 t=110.00] d=1.7320 ang=+5.677 w=0.11106 L=34.53 E_orb=-2.7837 B=1.8081 hp=-9.42e-04 hx=+1.56e-04
+
+=== SUMMARY TABLE 1: PRE-MERGER PURE-GRAVITY INSPIRAL WINDOW (t=13 -> 78, d >= 4.0) ===
+  Run Mode               | d_early -> d_pre  | w_early -> w_pre  | L_pre/L_e | GW h_+/h_x corr (amp)
+  Control (RR=0.0x)      |  5.7485 -> 4.6572  | 0.02601 -> 0.04004 |   1.0114  | +0.696/+0.885 (0.33/0.41)
+  Exact 2.5PN (RR=1.0x)  |  5.7485 -> 4.6557  | 0.02601 -> 0.04006 |   1.0113  | +0.696/+0.885 (0.33/0.41)
+  Chirp Test (RR=400.0x) |  5.7476 -> 4.0758  | 0.02588 -> 0.04942 |   0.9590  | +0.682/+0.908 (0.50/0.51)
+
+=== SUMMARY TABLE 2: FULL INSPIRAL-TO-MERGER RUN (t=13 -> 110, ~1 full orbit!) ===
+  Run Mode               | d_early -> d_late | ang(rad) | L_fin/L_e | B_tot (init->fin) | GW surge (peak/early)
+  Control (RR=0.0x)      |  5.7485 -> 2.6616  |   5.606  |   1.0332  |  1.8451 -> 1.8054  | 8.3x (3.29e-04 -> 2.74e-03)
+  Exact 2.5PN (RR=1.0x)  |  5.7485 -> 2.6601  |   5.608  |   1.0304  |  1.8451 -> 1.8052  | 8.3x (3.29e-04 -> 2.74e-03)
+  Chirp Test (RR=400.0x) |  5.7476 -> 1.8164  |   6.255  |   0.4383  |  1.8451 -> 1.8202  | 6.1x (3.27e-04 -> 2.00e-03)
+
+--- TEST 12B EINSTEIN-PETERS-MATHEWS VERDICT (PRE-MERGER PURE-GRAVITY WINDOW!) ---
+  [EXACT 1.0x 2.5PN] Net separation shrinkage (RR1 - RR0):   -0.001420 (-0.0247%)
+  [EXACT 1.0x 2.5PN] Net angular momentum loss (-dL_net):    1.093681e-02
+  [EXACT 1.0x 2.5PN] Exact Peters-Mathews int (P/w) dt:      1.719239e-02
+  [EXACT 1.0x 2.5PN] Ratio (-dL_net / dL_PM_kin):            0.6361  (1PN redshifted GR = 0.77, flat = 1.00!)
+  [EXACT 1.0x 2.5PN] Ratio (-dE_net / P_PM_kin):             -0.8934
+
+  [CHIRP 400x 2.5PN] Net pre-merger shrinkage (RR400 - RR0): -0.580447 (-10.10% inspiral!)
+  [CHIRP 400x 2.5PN] Net angular momentum loss (-dL_net):    4.643024e+00 vs PM 7.458098e+00 (ratio = 0.6225)
+  [CHIRP 400x 2.5PN] Linear coupling scaling dL(400)/dL(1):  424.5  (exact = 400 + chirp runaway!)
+  [CHIRP 400x 2.5PN] UPWARD KEPLER CHIRP (w_RR400 / w_RR0):  1.24036  (EXACT Kepler d^{-3/2} = 1.22113!)
+  [CHIRP 400x MERGER] Full-run merger shrinkage (RR400-RR0): -0.8442 (-14.69% -> topological B=+2 merger!)
+  [CHIRP 400x MERGER] Full-run L loss: -dL_net = 52.71 vs PM 99.57 (ratio = 0.5294 | 1x ratio = 0.5350)
+  [LIVE 3D GW FIELD]  Pre-merger h_+ / h_x corr vs Einstein: +0.6961 / +0.8846 (amp=0.33 / 0.41)
+  [LIVE 3D GW FIELD]  Full-run   h_+ / h_x corr vs Einstein: +0.6021 / +0.7218 (amp=0.68 / 0.57)
+
+Total Test 12B runtime: 133.87 s

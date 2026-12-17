@@ -1,0 +1,45 @@
+====================================================================================================
+  ACTION #5: FULL 10-COMPONENT SPIN-2 LINEARIZED GR COUPLED TO LIVE 3+1D CAUSAL BRAIDS
+====================================================================================================
+
+====================================================================================================
+  TEST 5A: LIVE SPINNING B = +1 CAUSAL BRAID -> EXACT KERR / LENSE-THIRRING FRAME-DRAGGING
+  Full 10-Component Spin-2 Solver: Box hbar_{mu nu} = -16 pi G T_{mu nu} (omega_z = 0.22)
+====================================================================================================
+  Spinning B=+1 Braid: M_rest = 213.557 | Exact Spin Angular Momentum J_z = +45.1138 (Inertia Lambda = J/w = 205.06)
+  Equatorial Gravitomagnetic Frame-Dragging Field h_{0y}(r) vs Exact Kerr (-2 G J_z / r^2):
+    r =  3.50 : h_0y(r) = -1.394444e-03 | implied Kerr J_z = +42.7049 (ratio J_Kerr/J_braid = 0.9466)
+    r =  4.06 : h_0y(r) = -1.057646e-03 | implied Kerr J_z = +43.5845 (ratio J_Kerr/J_braid = 0.9661)
+    r =  4.62 : h_0y(r) = -8.271118e-04 | implied Kerr J_z = +44.1355 (ratio J_Kerr/J_braid = 0.9783)
+    r =  5.18 : h_0y(r) = -6.632032e-04 | implied Kerr J_z = +44.4883 (ratio J_Kerr/J_braid = 0.9861)
+    r =  5.74 : h_0y(r) = -5.428836e-04 | implied Kerr J_z = +44.7168 (ratio J_Kerr/J_braid = 0.9912)
+    r =  6.30 : h_0y(r) = -4.521554e-04 | implied Kerr J_z = +44.8651 (ratio J_Kerr/J_braid = 0.9945)
+    r =  6.86 : h_0y(r) = -3.821614e-04 | implied Kerr J_z = +44.9609 (ratio J_Kerr/J_braid = 0.9966)
+  [KERR / LENSE-THIRRING VERDICT]:
+    Dipole power law h_0y ~ 1/r^q       : q = 1.9257 (Exact Kerr = 2.0000!)
+    Kerr Spin Equivalence J_Kerr/J_braid: 0.9799 (Exact GR = 1.0000!)
+    Lense-Thirring precession (r=4.48)  : Omega_eq = -8.3238e-05 (exact -1.0035e-04, ratio=0.8295)
+    Polar/Equatorial dipole ratio       : Omega_pole / Omega_eq = -2.1464 (Exact Kerr = -2.0000!)
+    Harmonic gauge |div h_0|/|grad h_0| : 1.226e-02 (exact Lorenz gauge = 0!)
+
+====================================================================================================
+  TEST 5B: LIVE GRAZING B=+1 / B=-1 COLLISION -> FULL SPIN-2 (h_+, h_x) GWs VS EINSTEIN QUADRUPOLE
+  All 10 Components of Box hbar_{mu nu} = -16 pi G T_{mu nu} Evolved Live in 3+1D!
+====================================================================================================
+  Detectors along +z (perpendicular to xy collision plane): z_1 = 5.18, z_2 = 7.42 (dz = 2.24)
+  [SPIN-2 GRAVITATIONAL WAVE VERDICT (LIVE 3+1D PDE AT z_2=7.42 vs EINSTEIN FORMULA)]:
+    h_+ (0.5*(hbar_xx-hbar_yy)): peak PDE=2.412e-03 vs Ein=3.165e-03 | corr(stress)=+0.9655, corr(d2Q)=+0.9337 | RMS ratio=0.725
+    h_x (hbar_xy)              : peak PDE=2.220e-03 vs Ein=3.455e-03 | corr(stress)=+0.9265, corr(d2Q)=+0.9034 | RMS ratio=0.741
+    GW propagation speed z1->z2: v_GW = 1.0299 c (best lag = 2.18, xcorr = 0.9914; exact GR = 1.0000 c!)
+    Harmonic gauge |d^mu hbar_{mu 0}|/|d h| : 0.3623 (emergent from covariant d^mu T_{mu nu} = 0!)
+
+====================================================================================================
+  TEST 5C: LIVE MASSLESS WAVEPACKET GRAZING SPIN-2 B = +1 BRAID -> EINSTEIN 4GM/b (2x NEWTON!)
+  Comparing Full Spin-2 Metric (h_00 + h_ij) vs Newtonian-Only (h_00 only) Directly in 3+1D!
+====================================================================================================
+  Braid mass M = 209.588 | Impact parameter b = 4.50 | Path x in [-10.5, +10.3] (finite-path factor 0.9178)
+    Flat-space box control (G = 0)        : theta_0 = 0.02184 rad (subtracted cleanly)
+    Newtonian-only (h_00 only, h_ij = 0)  : theta_N = 0.03480 rad (exact 2GM/b = 0.03420, ratio = 1.0177)
+    Full Spin-2 GR (h_00 + spatial h_ij)  : theta_GR= 0.06846 rad (exact 4GM/b = 0.06839, ratio = 1.0011)
+    EXACT EINSTEIN RATIO theta_GR / theta_Newton = 1.9673  (Exact 4D GR = 2.0000!)
+

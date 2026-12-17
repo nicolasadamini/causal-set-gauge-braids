@@ -1,0 +1,36 @@
+Action #12 running with OpenMP (8 threads)
+
+[1D Exact Hedgehog (kappa=2.0, m_pi=0.72)]: E2=85.45, E4=127.06, E0=13.79, M=226.30 | Derrick E4/(E2+3E0)=1.00196
+
+=========================================================================
+TEST 12A: Nonlinear 1PN Perihelion Precession on Live 3+1D B=+1 Braid
+          (Exact PPN separation: Newton vs Linearized GR vs Nonlinear 1PN)
+=========================================================================
+Setup: Live 3+1D B=+1 braid (72x72x34, h=0.25, dt=0.022), GM=0.105, r_apo=3.20, v_0=0.165
+
+  Metric Theory                   | Braid dPhi (rad) | Exact Geod (rad) | Ratio | PPN/GR | r_p   | B_cons | E_drift
+  Mode 0: Newtonian (g=0, b=0)    |     +0.0238      |     +0.5645       | 0.042 |  0.667 |  2.29 | 0.9827 | +0.29%
+  Mode 1: Linear GR (g=1, b=0)    |     +1.0491      |     +1.2559       | 0.835 |  1.333 |  1.89 | 0.9871 | +0.50%
+  Mode 2: Nonlinear 1PN (g=1,b=1) |     +0.6111      |     +0.7431       | 0.822 |  1.000 |  2.26 | 0.9801 | +0.38%
+
+--- TEST 12A PPN SEPARATION VERDICT (Live 3+1D Extended Topological Braid!) ---
+  Live Braid (Linear GR / Nonlinear 1PN GR) = 1.717  (exact continuum = 1.690, PPN = 1.333)
+  Live Braid (Newtonian / Nonlinear 1PN GR) = 0.039  (exact continuum = 0.760, PPN = 0.667)
+  Live Braid Nonlinear 1PN vs Exact Einstein = 0.822 (17.77% exact!)
+
+=========================================================================
+TEST 12B: Live 3+1D Binary B=+1/+1 Braid Mutual Orbit & GW Inspiral Chirp
+          (Conservative RR=OFF Control vs Live 2.5PN Burke-Thorne RR=ON)
+=========================================================================
+  Run Mode               | d_early -> d_late |  Delta d  | w_early -> w_late | B_tot (init->fin) | h_+ / h_x corr
+  Conservative (RR=OFF)  |  4.6250 -> 20.7018  | +16.0768   |  0.0225 -> 0.0000   |  1.8662 -> -0.0000  | -0.000 / -0.001
+  Live GW Inspiral(RR=ON)|  4.6014 -> 8.8977  | +4.2963   |  0.0273 -> 0.0132   |  1.8662 -> 2.0991  | +0.002 / -0.000
+
+--- TEST 12B EINSTEIN-PETERS-MATHEWS ENERGY BALANCE & CHIRP VERDICT ---
+  Net separation shrinkage (RR_ON - RR_OFF):   -11.7805  (-256.02% inspiral!)
+  Orbital frequency chirp w_fin / w_init:      0.4823  (Kepler d^{-3/2} pred = 0.3719)
+  Live braid orbital energy loss (-Delta E):   -1.5256  (net vs ctrl = 0.9156)
+  Exact Peters-Mathews GW power integral:      0.0097  (ratio net/PM = 94.672)
+  Live 3D grid far-field GW wave energy flux:  2196797326649.7156  (ratio wave/PM = 227152459123970.094)
+
+Total Action #12 runtime: 220.71 s

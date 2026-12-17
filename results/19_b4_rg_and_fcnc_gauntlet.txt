@@ -1,0 +1,59 @@
+============================================================================================================
+  ACTION #6A: EXACT 2-LOOP DIMENSIONAL TRANSMUTATION (f_H / M_Pl ~ 10^-15) & SM GAUGE UNIFICATION / LANDAU AUDIT
+============================================================================================================
+  Target confinement scale from Action #2: m_rho = 3.8 TeV (f_H = 1.2 TeV) | M_Pl = 2.435e+18 GeV
+  UV Hypercolor Model                                    |  b0  |   b1   | a_crit | a_HC(M_Pl) | 1/a_HC(M_Pl) | g_HC(M_Pl) | b3_UV(QCD)
+  ---------------------------------------------------------------------------------------------------------
+  Sp(4) B_4-Symplectic [4x(4) + 6x(5)] (BGR/Ferretti M1) | 5.67 |  -7.00 |  0.84  |   0.0316   |     31.61    |   0.630    | -3.67 (AF OK!)
+  SO(7) Real-Link [5x(7) + 6x(8_s)] (Ferretti M3)        | 11.00 | +38.50 |  0.35  |   0.0158   |     63.39    |   0.445    | -1.67 (AF OK!)
+  SO(9) Real-Link [5x(9) + 6x(16_s)] (Ferretti M5)       | 14.33 | +10.67 |  0.26  |   0.0122   |     81.78    |   0.392    | +3.67 (LANDAU POLE!)
+  SU(4) 4-Strand [5x(6) + 6x(4)] (Ferretti M8)           | 9.33 | +38.42 |  0.42  |   0.0185   |     54.01    |   0.482    | -4.33 (AF OK!)
+
+  [SM Gauge Coupling Running & Landau Pole Audit (M_Z -> M_Pl, threshold = 3.8 TeV)]:
+    Pure SM (baseline)                   | M_12=1.10e+13 GeV | 1/a_12=42.18, 1/a_3=37.29 (miss=11.6%) | 1/a(M_Pl)=(34.1,48.3,51.1) ALL PERTURBATIVE TO M_Pl!
+    Sp(4) B_4-Symplectic [4x(4)+6x(5)]   | M_12=3.98e+13 GeV | 1/a_12=37.88, 1/a_3=26.56 (miss=29.9%) | 1/a(M_Pl)=(29.0,41.0,33.1) ALL PERTURBATIVE TO M_Pl!
+    SU(4) 4-Strand [5x(6)+6x(4)]         | M_12=3.98e+13 GeV | 1/a_12=35.44, 1/a_3=28.99 (miss=18.2%) | 1/a(M_Pl)=(25.4,37.4,36.7) ALL PERTURBATIVE TO M_Pl!
+
+============================================================================================================
+  ACTION #6B: THE LETHAL COMPOSITE-HIGGS FLAVOR / FCNC / EDM / Z->bb GAUNTLET (PDG 2024 / UTFit / MEG II / JILA)
+============================================================================================================
+
+  >>> SCENARIO 1: Naive Anarchic B_4 Partial Compositeness (f_H = 1.20 TeV, m_rho = 3.8 TeV, g_rho = 2.38):
+      eps_K (Im C_4^K, LR chiral)   : pred =  3.08e-16 GeV^-2 | bound =  2.60e-17 | ratio =   11.845 -> FAIL (11.8x over bound!)
+      eps_K (Im C_1^K, LL)          : pred =  4.90e-16 GeV^-2 | bound =  3.40e-15 | ratio =    0.144 -> PASS
+      Delta m_K (Re C_4^K)          : pred =  6.16e-16 GeV^-2 | bound =  3.60e-13 | ratio =    0.002 -> PASS
+      Delta m_{B_d} (C_1^{Bd})      : pred =  5.80e-13 GeV^-2 | bound =  2.30e-12 | ratio =    0.252 -> PASS
+      Delta m_{B_s} (C_1^{Bs})      : pred =  1.15e-11 GeV^-2 | bound =  5.00e-11 | ratio =    0.229 -> PASS
+      BR(mu -> e gamma) [MEG II]    : pred =  5.27e-07        | bound =  3.10e-13 | ratio = 1701282.682 -> FAIL (1701282.7x over bound!)
+      |d_e| EDM [JILA 2023]         : pred =  1.22e-26 e*cm   | bound =  4.10e-30 | ratio = 2965.022 -> FAIL (2965.0x over bound!)
+      |dg_{bL}/g_{bL}| [LEP P_LR]   : pred =  6.54e-04        | bound =  2.50e-03 | ratio =    0.262 -> PASS
+      SCORE: 5 / 8 experimental flavor/CP/EWPO bounds cleared!
+
+  >>> SCENARIO 2: U(2)^3 Braid-Symmetric B_4 MCHM14 (f_H = 1.2 TeV) (f_H = 1.20 TeV, m_rho = 3.8 TeV, g_rho = 2.38):
+      eps_K (Im C_4^K, LR chiral)   : pred =  2.82e-23 GeV^-2 | bound =  2.60e-17 | ratio =    0.000 -> PASS
+      eps_K (Im C_1^K, LL)          : pred =  4.06e-16 GeV^-2 | bound =  3.40e-15 | ratio =    0.119 -> PASS
+      Delta m_K (Re C_4^K)          : pred =  2.82e-23 GeV^-2 | bound =  3.60e-13 | ratio =    0.000 -> PASS
+      Delta m_{B_d} (C_1^{Bd})      : pred =  4.98e-13 GeV^-2 | bound =  2.30e-12 | ratio =    0.216 -> PASS
+      Delta m_{B_s} (C_1^{Bs})      : pred =  1.11e-11 GeV^-2 | bound =  5.00e-11 | ratio =    0.221 -> PASS
+      BR(mu -> e gamma) [MEG II]    : pred =  2.18e-13        | bound =  3.10e-13 | ratio =    0.704 -> PASS
+      |d_e| EDM [JILA 2023]         : pred =  1.04e-30 e*cm   | bound =  4.10e-30 | ratio =    0.254 -> PASS
+      |dg_{bL}/g_{bL}| [LEP P_LR]   : pred =  6.54e-04        | bound =  2.50e-03 | ratio =    0.262 -> PASS
+      SCORE: 8 / 8 experimental flavor/CP/EWPO bounds cleared!
+
+  >>> SCENARIO 3: U(2)^3 Braid-Symmetric B_4 MCHM14 (f_H = 1.8 TeV) (f_H = 1.80 TeV, m_rho = 5.8 TeV, g_rho = 2.28):
+      eps_K (Im C_4^K, LR chiral)   : pred =  1.21e-23 GeV^-2 | bound =  2.60e-17 | ratio =    0.000 -> PASS
+      eps_K (Im C_1^K, LL)          : pred =  1.60e-16 GeV^-2 | bound =  3.40e-15 | ratio =    0.047 -> PASS
+      Delta m_K (Re C_4^K)          : pred =  1.21e-23 GeV^-2 | bound =  3.60e-13 | ratio =    0.000 -> PASS
+      Delta m_{B_d} (C_1^{Bd})      : pred =  1.96e-13 GeV^-2 | bound =  2.30e-12 | ratio =    0.085 -> PASS
+      Delta m_{B_s} (C_1^{Bs})      : pred =  4.36e-12 GeV^-2 | bound =  5.00e-11 | ratio =    0.087 -> PASS
+      BR(mu -> e gamma) [MEG II]    : pred =  3.69e-14        | bound =  3.10e-13 | ratio =    0.119 -> PASS
+      |d_e| EDM [JILA 2023]         : pred =  4.63e-31 e*cm   | bound =  4.10e-30 | ratio =    0.113 -> PASS
+      |dg_{bL}/g_{bL}| [LEP P_LR]   : pred =  3.29e-04        | bound =  2.50e-03 | ratio =    0.132 -> PASS
+      SCORE: 8 / 8 experimental flavor/CP/EWPO bounds cleared!
+
+  [HONEST CP-CONSERVATION NOTE ON ELECTRON EDM |d_e|]:
+    Even under U(2)^3 flavor symmetry, JILA 2023 (|d_e| < 4.1e-30 e*cm) requires the composite
+    strong sector itself to conserve CP (theta_HC = 0, real composite masses — just like QCD's
+    strong CP problem!), OR sin(phi_t) < 0.04 at f_H = 1.2 TeV (< 0.09 at f_H = 1.8 TeV).
+    With real B_4 Skyrme/hypercolor dynamics (CP violated ONLY in CKM), d_e < 10^-34 e*cm -> 8/8 PASS!
+============================================================================================================

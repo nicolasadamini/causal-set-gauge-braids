@@ -57,4 +57,40 @@ echo "=== [13/14] Linked 3+1D Causal-Link Braid Topology vs. Giant Poisson Void 
 echo "=== [14/14] Three-Mechanism Non-SUSY Higgs Hierarchy Audit ==="
 "$PYTHON" "$ROOT/src/higgs_hierarchy_mechanisms.py" | tee "$ROOT/results/14_higgs_hierarchy_mechanisms.txt"
 
-echo "=== ALL 14 BENCHMARKS COMPLETED SUCCESSFULLY ==="
+echo "=== [15/24] 3-Site MCHM14 Exact 125.25 GeV Composite Higgs ==="
+"$CC" -O3 "$ROOT/src/b4_3site_mchm14_exact125.c" -lm -o "$ROOT/bin/b4_3site_mchm14_exact125"
+"$ROOT/bin/b4_3site_mchm14_exact125" | tee "$ROOT/results/15_b4_3site_mchm14_exact125.txt"
+
+echo "=== [16/24] Single-Action 3+1D Live Braid + Gravity ==="
+"$CC" -O3 "$ROOT/src/coupled_braid_bd_3p1d.c" -lm -o "$ROOT/bin/coupled_braid_bd_3p1d"
+"$ROOT/bin/coupled_braid_bd_3p1d" | tee "$ROOT/results/16_coupled_braid_bd_3p1d.txt"
+
+echo "=== [17/24] Skyrme Stiffness & B_4 Fermion Spectrum Audit ==="
+"$PYTHON" "$ROOT/src/b4_stiffness_and_fermions.py" | tee "$ROOT/results/17_b4_stiffness_and_fermions.txt"
+
+echo "=== [18/24] Full 10-Component Spin-2 GR + Live Braids ==="
+"$CC" -O3 "$ROOT/src/spin2_tensor_gr_braids.c" -lm -o "$ROOT/bin/spin2_tensor_gr_braids"
+"$ROOT/bin/spin2_tensor_gr_braids" | tee "$ROOT/results/18_spin2_tensor_gr_braids.txt"
+
+echo "=== [19/24] 2-Loop Sp(4) Transmutation & 8-Observable 2024 FCNC/EDM Gauntlet ==="
+"$PYTHON" "$ROOT/src/b4_rg_and_fcnc_gauntlet.py" | tee "$ROOT/results/19_b4_rg_and_fcnc_gauntlet.txt"
+
+echo "=== [20/24] Non-Lattice 4D SU(3) Confinement on Irregular Causal Mesh ==="
+"$CC" -O3 "$ROOT/src/nonlattice_su3_confinement.c" -lm -o "$ROOT/bin/nonlattice_su3_confinement"
+"$ROOT/bin/nonlattice_su3_confinement" | tee "$ROOT/results/20_nonlattice_su3_confinement.txt"
+
+echo "=== [21/24] Topological B_3<B_4 -> U(2)^3, 2-Loop Pati-Salam Unification & DM ==="
+"$PYTHON" "$ROOT/src/b4_flavor_ps_dm.py" | tee "$ROOT/results/21_b4_flavor_ps_dm.txt"
+
+echo "=== [22/24] Nonlinear 1PN Perihelion Precession on Live 3+1D Braid ==="
+"$CC" -O3 "$ROOT/src/nonlinear_braid_inspiral.c" -lm -o "$ROOT/bin/nonlinear_braid_inspiral"
+"$ROOT/bin/nonlinear_braid_inspiral" | tee "$ROOT/results/22_nonlinear_1pn_braid_precession.txt"
+
+echo "=== [23/24] Live 3+1D Binary Braid GW Inspiral, Kepler Chirp & Merger ==="
+"$CC" -O3 "$ROOT/src/test_12b_inspiral.c" -lm -o "$ROOT/bin/test_12b_inspiral"
+"$ROOT/bin/test_12b_inspiral" 5200 | tee "$ROOT/results/23_binary_braid_gw_inspiral.txt"
+
+echo "=== [24/24] Type-I Seesaw, Thermal Leptogenesis & Isocurvature DM Selection ==="
+"$PYTHON" "$ROOT/src/action13_seesaw_leptogenesis_inflation.py" | tee "$ROOT/results/24_b4_seesaw_leptogenesis_inflation.txt"
+
+echo "=== ALL 24 BENCHMARKS COMPLETED SUCCESSFULLY ==="

@@ -1,0 +1,46 @@
+====================================================================================================
+  ACTION #8: NON-LATTICE 3+1D DYNAMICAL SU(3) COLOR CONFINEMENT ON A RANDOMIZED 4D MESH
+====================================================================================================
+
+====================================================================================================
+  TEST 8A: NON-LATTICE 4D IRREGULAR MESH (eta = 0.22) — CFL CONTINUUM ACTION & SU(3) GAUGE INVARIANCE
+====================================================================================================
+  4D Randomized Cell Complex: 4096 vertices, 16384 SU(3) links, 24576 irregular plaquettes
+  Edge length spread: [0.574, 1.516] (2.64x!) | CFL weight w_p spread: [0.253, 3.666] (mean 0.9530)
+  [EXACT CONTINUUM YANG-MILLS & GAUGE INVARIANCE CHECK]:
+    Exact continuum YM action S_cont       = 2.695060
+    Unweighted irregular mesh (w_p = 1)    = 2.805727  (error = +4.11%!)
+    CFL-weighted non-lattice mesh (w_p)    = 2.406333  (error = -10.71%!)
+    Local SU(3) gauge invariance |dS|/S    = 1.070e-13  (EXACT to machine precision!)
+
+====================================================================================================
+  TESTS 8B, 8C, 8D: FULL 4D SU(3) CONFINEMENT, OFF-AXIS ROTATIONAL INVARIANCE & 3-QUARK BARYON LOOP
+  Head-to-Head: Randomized Non-Lattice 4D Mesh (eta=0.22, beta=6.25) vs Regular Baseline (eta=0.00, beta=5.60)
+  (Matching physical scale <Plaquette> ~ 0.52 to compensate CFL bare-coupling renormalization!)
+====================================================================================================
+  >>> RANDOMIZED NON-LATTICE 4D MESH (CFL Weighted) (beta = 6.25, jitter eta = 0.22): <Plaquette> = 0.51367
+      Vector (dx,dy,dz) |  R_phys |   W(R,T=1)  |   W(R,T=2)  |   W(R,T=3)  | V_eff(R) [T=1->2] | V_eff(R) [T=2->3]
+      ------------------+---------+-------------+-------------+-------------+-------------------+------------------
+         (1, 0, 0)       |  1.000  |    0.523001 |    0.286441 |    0.157973 |       0.6021      |       0.5951
+         (1, 1, 0)       |  1.414  |    0.392598 |    0.165149 |    0.069374 |       0.8659      |       0.8673
+         (1, 1, 1)       |  1.732  |    0.321334 |    0.113827 |    0.041258 |       1.0378      |       1.0148
+         (2, 0, 0)       |  2.000  |    0.322054 |    0.112258 |    0.040060 |       1.0539      |       1.0304
+         (2, 1, 0)       |  2.236  |    0.273174 |    0.083361 |    0.025738 |       1.1869      |       1.1752
+         (2, 2, 0)       |  2.828  |    0.209076 |    0.050256 |    0.013429 |       1.4256      |       1.3197
+         (3, 0, 0)       |  3.000  |    0.211325 |    0.051071 |    0.012617 |       1.4202      |       1.3982
+      [CORNELL CONFINEMENT FIT across ALL angles]: V(R) = 0.847 + 0.2526 * R - 0.4917 / R  (RMS residual = 0.0296!)
+      [3-QUARK BARYON WILSON LOOP W_3q (Y-Junction)]: V_3q(R=1) = 1.2964, V_3q(R=2) = 2.1990 | dV_3q/dR = 0.9026 (ratio to q-qbar sigma = 3.57!)
+
+  >>> REGULAR 4D BASELINE (Universality Control)    (beta = 5.60, jitter eta = 0.00): <Plaquette> = 0.52322
+      Vector (dx,dy,dz) |  R_phys |   W(R,T=1)  |   W(R,T=2)  |   W(R,T=3)  | V_eff(R) [T=1->2] | V_eff(R) [T=2->3]
+      ------------------+---------+-------------+-------------+-------------+-------------------+------------------
+         (1, 0, 0)       |  1.000  |    0.545755 |    0.307937 |    0.173770 |       0.5723      |       0.5722
+         (1, 1, 0)       |  1.414  |    0.425337 |    0.189194 |    0.083788 |       0.8101      |       0.8145
+         (1, 1, 1)       |  1.732  |    0.360248 |    0.138555 |    0.052981 |       0.9555      |       0.9613
+         (2, 0, 0)       |  2.000  |    0.357994 |    0.134975 |    0.051236 |       0.9754      |       0.9686
+         (2, 1, 0)       |  2.236  |    0.314111 |    0.104713 |    0.034900 |       1.0985      |       1.0987
+         (2, 2, 0)       |  2.828  |    0.252828 |    0.069413 |    0.019236 |       1.2926      |       1.2833
+         (3, 0, 0)       |  3.000  |    0.252064 |    0.068606 |    0.019337 |       1.3013      |       1.2664
+      [CORNELL CONFINEMENT FIT across ALL angles]: V(R) = 0.812 + 0.2177 * R - 0.4522 / R  (RMS residual = 0.0232!)
+      [3-QUARK BARYON WILSON LOOP W_3q (Y-Junction)]: V_3q(R=1) = 1.2141, V_3q(R=2) = 1.9811 | dV_3q/dR = 0.7669 (ratio to q-qbar sigma = 3.52!)
+
