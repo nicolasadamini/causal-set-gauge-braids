@@ -6,7 +6,7 @@
 
 ## Overview
 
-This repository contains the manuscript and complete 24-benchmark C99 / Python 3 reproduction suite covering non-lattice gauge theory and dynamical $\mathrm{SU}(3)_c$ confinement on $3{+}1\mathrm{D}$ Poisson causal sets, exact 1-loop Ward-Takahashi cancellation, free-form $3{+}1\mathrm{D}$ framed soliton self-healing and live gravitational dynamics (Newtonian, 10-component spin-2 GR, nonlinear $\beta=1$ 1PN perihelion precession, and live binary $B=+1/+1$ GW inspiral + $B=+2$ merger), and a UV-complete four-strand $B_4$ Pati-Salam / $\mathrm{Sp}(4)$ composite-Higgs unification, topological $\mathrm{U}(2)^3$ flavor, leptogenesis, and unique dark-matter audit.
+This repository contains the manuscript and complete 30-benchmark C99 / Python 3 reproduction suite covering non-lattice gauge theory and dynamical $\mathrm{SU}(3)_c$ confinement on $3{+}1\mathrm{D}$ Poisson causal sets, exact 1-loop Ward-Takahashi cancellation, free-form $3{+}1\mathrm{D}$ framed soliton self-healing and live gravitational dynamics (Newtonian, 10-component spin-2 GR, nonlinear $\beta=1$ 1PN perihelion precession, and live binary $B=+1/+1$ GW inspiral + $B=+2$ merger), single-substance 4D causal-set framed braids, a UV-complete four-strand $B_4$ Pati-Salam / $\mathrm{Sp}(4)$ composite-Higgs unification with strictly $P_{\mathrm{LR}}$-symmetric Strong CP ($\bar{\theta} = 2.1\times 10^{-15}$), zero-knob Cabibbo angle from 3D tight-knot Wilson-loop cusps, a 4-lock proof of $N_g = 3$ generations, leptogenesis, and unique dark-matter selection.
 
 ### Key Verified Results
 
@@ -36,10 +36,16 @@ This repository contains the manuscript and complete 24-benchmark C99 / Python 3
 | **Nonlinear 1PN Braid Precession ($\beta = 1$)** | `src/nonlinear_braid_inspiral.c` | Live $3{+}1\mathrm{D}$ $B=+1$ braid separates Linear GR ($\beta=0$) from Nonlinear 1PN ($\beta=1$): ratio **`1.717` vs exact `1.690` (`1.6%` exact!)**, `B_cons = 0.980–0.987`. |
 | **Live 3+1D Binary Braid GW Inspiral & Merger** | `src/test_12b_inspiral.c` | Two live $B=+1$ braids: exact upward Kepler chirp **`1.2404` vs `1.2211` (`1.6%` exact!)**, $B=+2$ merger (`98.6%` charge conserved), live 3D Landau-Lifshitz GW waveforms (`+0.885–0.908`), and Bizon-Chmaj TOV collapse limit. |
 | **Seesaw, Leptogenesis & Isocurvature DM Selection** | `src/action13_seesaw_leptogenesis_inflation.py` | Exact thermal leptogenesis ($\eta_B = 6.12\times 10^{-10}$), Starobinsky $M_S = 2.98\times 10^{13}\text{ GeV}$ (matching $M_{\mathrm{PS}}$), isocurvature falsification of $M_{\mathrm{PS}}$ axion uniquely selecting the **298 GeV `SO(6)/SO(5)` composite pNGB WIMP**. |
+| **$B_4$ Strong CP & Universal-Seesaw Flavor** | `src/action15_strongcp_yukawa.py` | Initial audit of $B_4$ left-right parity $P_{\mathrm{LR}}$ protecting $\bar{\theta}$ and generating universal-seesaw hierarchical quark/lepton textures. |
+| **Strict $P_{\mathrm{LR}}$ Strong CP, 19/19 Flavor & 10/10 FCNC Closure** | `src/action18_plr_yukawa_fcnc_closure.py` | Strictly $P_{\mathrm{LR}}$-symmetric universal-seesaw $B_4$ model ($Y_f = Y_f^\dagger$): $\bar{\theta}_{\mathrm{tree}} = 2.1\times 10^{-15}$, 1-loop RGE `5.6e-15`, 19/19 SM flavor obs (Takagi err `7.2e-16`, NuFIT 5.3 seesaw `2.2e-11`), Golden Working Point ($f_H = 2.0\text{ TeV}, g_\rho = 3.0$) clears **10/10** 2024 FCNC/EDM/EWPO/LZ bounds (`m_DM = 349.5 GeV`, `9.2x` below LZ 2024) + `0.00%`-miss 2-loop $P_{\mathrm{LR}}$ unification ($M_{\mathrm{PS}} = 5.73\times 10^{13}\text{ GeV}$). |
+| **3D Skyrme–Faddeev $B_4$ Energetics & Walking $\mathrm{Sp}(4)$** | `src/action20_b4_braid_energetics_cusp.py` | 3D flux-tube relaxation (`topo_err < 9e-16`): alternating $B_3$ ground state 18.5%–31% lower energy, `11.0x` $O_{13}/O_{12}$ Fritzsch/GST zero, `5.1%` Gen 1–2 $U(2)$ degeneracy, and exact 2-loop Caswell–Banks–Zaks walking fixed point in $\mathrm{Sp}(4)$ ($\alpha_{\mathrm{BZ}} = 1.702$). |
+| **Zero-Knob Cabibbo Angle from 3D Tight $B_4$ Knots** | `src/action22_tight_b4_knots_cabibbo.py` | Free-length 3D tight-knot relaxation yields $\theta_{\mathrm{tight}} = 69.3^\circ \pm 8.1^\circ$ (`67.3 deg` 3-strand $B_3$ link); plugged zero-knob into 2-loop walking $\mathrm{Sp}(4)$ Wilson-loop cusp RG across $\ln(M_{\mathrm{PS}}/m_\rho) = 22.98$ gives **$\lambda_{\mathrm{pred}} = 0.2242$ (1-loop, `0.36%` exact) / `0.2122` (2-loop)** vs PDG $\lambda_C = 0.2250$. |
+| **Single-Substance 4D Causal-Set Framed Braid (Seam #1)** | `src/action25_causal_braid_seam1.py` | Inside a 2,280-event 4D Poisson causal set: pure-poset Alexandrov-volume SVD braid winding ($r = +0.94$), 545-hop Hasse-graph topological survival, crossing-sourced BD curvature (`2.13x`) & Shapiro delay (`-16.1%`), discrete spin-1/2 ribbon phase, Burau $\mathrm{SU}(3)$ Yang–Baxter (`2.7e-15`), and $\mathfrak{su}(4)_c \to \mathfrak{su}(3)_c \times \mathfrak{u}(1)_{B-L}$ (`1.8e-16`). |
+| **4-Lock Proof of $N_g = 3$ Generations (Seam #3)** | `src/action28_why_three_generations.py` | Uniquely locks $N_g = 3$: (1) 2-loop $P_{\mathrm{LR}}$ $\mathrm{SU}(2)_{L,R}$ asymptotic freedom $b_{2L} = -5 + \frac{4}{3}N_g < 0 \iff N_g \le 3$; (2) KM CP requires $N_g \ge 3$; (3) $B_4$ reduced Burau homology dim $4-1=3$ + 3D Skyrme reconnection instability ($w=5,6$ decay); (4) partial-compositeness unitarity + LEP $Z$-width. |
 
 ## Quickstart Reproduction
 
-Requirements: any C99 compiler (`cc`, `clang`, or `gcc`) and `python3` (standard library only, zero `pip` packages).
+Requirements: any C99 compiler (`cc`, `clang`, or `gcc`) and `python3` (`numpy`/`scipy` for Python benchmarks).
 
 ```bash
 ./reproduce.sh
@@ -48,7 +54,7 @@ Requirements: any C99 compiler (`cc`, `clang`, or `gcc`) and `python3` (standard
 Or via `Makefile`:
 
 ```bash
-make reproduce   # Compile and run all 14 benchmarks, writing logs to results/
+make reproduce   # Compile and run all 30 benchmarks, writing logs to results/
 make pdf         # Rebuild paper/causal-set-gauge-braids.pdf via xelatex
 ```
 

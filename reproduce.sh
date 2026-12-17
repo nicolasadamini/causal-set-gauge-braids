@@ -90,7 +90,25 @@ echo "=== [23/24] Live 3+1D Binary Braid GW Inspiral, Kepler Chirp & Merger ==="
 "$CC" -O3 "$ROOT/src/test_12b_inspiral.c" -lm -o "$ROOT/bin/test_12b_inspiral"
 "$ROOT/bin/test_12b_inspiral" 5200 | tee "$ROOT/results/23_binary_braid_gw_inspiral.txt"
 
-echo "=== [24/24] Type-I Seesaw, Thermal Leptogenesis & Isocurvature DM Selection ==="
+echo "=== [24/30] Type-I Seesaw, Thermal Leptogenesis & Isocurvature DM Selection ==="
 "$PYTHON" "$ROOT/src/action13_seesaw_leptogenesis_inflation.py" | tee "$ROOT/results/24_b4_seesaw_leptogenesis_inflation.txt"
 
-echo "=== ALL 24 BENCHMARKS COMPLETED SUCCESSFULLY ==="
+echo "=== [25/30] B_4 Left-Right Parity Strong CP & Universal-Seesaw Audit ==="
+"$PYTHON" "$ROOT/src/action15_strongcp_yukawa.py" | tee "$ROOT/results/25_b4_strongcp_yukawa.txt"
+
+echo "=== [26/30] Strict P_LR Strong CP (theta ~ 2e-15), 19/19 Flavor & 10/10 2024 FCNC Closure ==="
+"$PYTHON" "$ROOT/src/action18_plr_yukawa_fcnc_closure.py" | tee "$ROOT/results/26_b4_plr_yukawa_fcnc_closure.txt"
+
+echo "=== [27/30] 3D Skyrme-Faddeev B_4 Flux-Tube Energetics & Walking Sp(4) Fixed Point ==="
+"$PYTHON" "$ROOT/src/action20_b4_braid_energetics_cusp.py" | tee "$ROOT/results/27_b4_braid_energetics_cusp.txt"
+
+echo "=== [28/30] Free-Length 3D Tight B_4 Knots & Zero-Knob Wilson-Loop Cusp Cabibbo Derivation ==="
+"$PYTHON" "$ROOT/src/action22_tight_b4_knots_cabibbo.py" | tee "$ROOT/results/28_tight_b4_knots_cabibbo.txt"
+
+echo "=== [29/30] Single-Substance 4D Causal-Set Framed Braid (Seam #1) ==="
+"$PYTHON" "$ROOT/src/action25_causal_braid_seam1.py" | tee "$ROOT/results/29_single_substance_causal_braid.txt"
+
+echo "=== [30/30] Four-Lock Uniqueness Proof of N_g = 3 Generations (Seam #3) ==="
+"$PYTHON" "$ROOT/src/action28_why_three_generations.py" | tee "$ROOT/results/30_b4_three_generations_seam3.txt"
+
+echo "=== ALL 30 BENCHMARKS COMPLETED SUCCESSFULLY ==="
